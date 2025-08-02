@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Idiyappam Thread Counter 🍜</title>
+  <style>
+    body {
+      background-color: #fcecc9;
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding-top: 50px;
+      color: #5a2c00;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    img {
+      width: 250px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      margin: 20px 0;
+    }
+    #threads {
+      font-size: 1.5em;
+      margin-top: 20px;
+    }
+    button {
+      font-size: 1.2em;
+      padding: 10px 20px;
+      background-color: #ffcc00;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 30px;
+    }
+    button:hover {
+      background-color: #ffaa00;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🥣 Idiyappam Thread Counter</h1>
+
+  <!-- 👇 Added Image -->
+  <img src="C:\Users\alkam\OneDrive\Desktop\idi\idiyappam.jpg" alt="Idiyappam">
+
+  <p>Click the button to press the idiyappam maker!</p>
+  
+  <button onclick="pressMachine()">Click to know</button>
+  
+  <div id="threads">Total Threads: 0<br>Presses: 0</div>
+<script>
+    let totalThreads = 0
+    
+    
+    
+    
+    
+    
+    ;
+
+    function pressMachine() {
+      totalThreads += 150;
+      document.getElementById("threads").innerText = 
+        "Total Threads: " + totalThreads;
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
