@@ -60,6 +60,7 @@ For Software:webapp
 # Video
 []https://drive.google.com/drive/folders/1BX1jZp9D-PfswB9w3EvG1s6MX-hFdqdK?usp=sharing
 
+# project link: https://idiyappam-thread.vercel.app/
 ## Team Contributions
 - [Alka Martin]: [using vscode,html,js]
 - [Name 2]: [idea and implementation]
